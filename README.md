@@ -2,7 +2,7 @@
 
 🎓 Computer Science Student  
 🤖 Aspiring Machine Learning Engineer  
-💻 Python | Java 
+💻 Python | Java    
 📍 Philippines  
 
 I enjoy building practical software solutions and exploring how data can be used to solve real-world problems.
@@ -14,7 +14,7 @@ Currently, I am strengthening my foundation in Machine Learning and Data Science
 ## 🚀 Technical Skills
 
 💻 Languages  
-Python • Java • JavaScript • HTML • CSS • SQL  
+Python • Java • SQL  
 
 📊 Data & Machine Learning  
 pandas • numpy • scikit-learn • matplotlib • data cleaning • basic modeling  
@@ -29,10 +29,6 @@ Git • GitHub • Android Studio • Firebase • MySQL • VS Code • XAMPP
 ### 📱 Budget Expense Tracker (Android App)
 Mobile app for tracking daily expenses with analytics and receipt upload  
 Tech: Java, Firebase
-
-### 🌐 Court Reservation System (Web App)
-Online reservation and payment system with admin dashboard  
-Tech: HTML, CSS, JavaScript, MySQL
 
 ### 🤖 Machine Learning Practice Projects
 Small ML projects using real datasets (classification, regression, EDA)  
