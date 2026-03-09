@@ -2,7 +2,7 @@
 
 🎓 Computer Science Student  
 🤖 Aspiring Machine Learning Engineer  
-💻 Python | Java | Web Development  
+💻 Python | Java 
 📍 Philippines  
 
 I enjoy building practical software solutions and exploring how data can be used to solve real-world problems.
